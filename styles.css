@@ -613,3 +613,162 @@ select:focus-visible {
     }
 }
 
+/* I created letter designs to represent the CIA Triad. */
+.security-card {
+    text-align: center;
+}
+.security-letter {
+    width: 85px;
+    height: 85px;
+    margin: 10px auto;
+    border: 2px solid #00A8E8;
+    border-radius: 50%;
+    background-color: #07111F;
+    color: #64D2FF;
+    font-size: 45px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 168, 232, 0.2);
+}
+.security-example {
+    padding: 12px;
+    background-color: #07111F;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: auto;
+}
+/* I added labels to separate threats from security defenses. */
+.security-tag {
+    align-self: flex-start;
+    color: #64D2FF;
+    background-color: #07111F;
+    border: 1px solid #00A8E8;
+    border-radius: 5px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.threat-tag {
+    color: #FF9B9B;
+    border-color: #FF9B9B;
+}
+/* I styled my security practices as a checklist. */
+.security-checklist {
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+    padding: 20px;
+}
+.security-checklist ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.security-checklist li {
+    padding: 12px;
+    border-bottom: 1px solid #2C5375;
+    color: #F5F7FA;
+}
+.security-checklist li:last-child {
+    border-bottom: none;
+}
+.security-checklist li::before {
+    content: "\2713";
+    color: #64D2FF;
+    font-weight: bold;
+    margin-right: 12px;
+}
+/* I designed the quiz to match the rest of my website. */
+.quiz-container {
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.quiz-header {
+    background-color: #07111F;
+    border-bottom: 1px solid #00A8E8;
+    padding: 25px;
+}
+.quiz-header h3 {
+    margin: 0;
+}
+.quiz-header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+#security-quiz {
+    padding: 25px;
+}
+fieldset {
+    border: 1px solid #2C5375;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 0 0 25px;
+    min-width: 0;
+}
+legend {
+    color: #64D2FF;
+    font-weight: bold;
+    padding: 0 10px;
+}
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #07111F;
+    border: 1px solid #2C5375;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+fieldset label:hover {
+    border-color: #00A8E8;
+}
+input[type="radio"] {
+    accent-color: #00A8E8;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+.quiz-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+#quiz-result:not(:empty) {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #07111F;
+    border: 1px solid #00A8E8;
+    border-radius: 8px;
+    color: #64D2FF;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* I adjusted the quiz layout for smaller screens. */
+@media screen and (max-width: 750px) {
+    #security-quiz {
+        padding: 15px;
+    }
+    fieldset {
+        padding: 12px;
+    }
+    fieldset label {
+        font-size: 14px;
+        padding: 12px;
+    }
+    .quiz-buttons {
+        flex-direction: column;
+    }
+    .security-letter {
+        width: 70px;
+        height: 70px;
+        font-size: 35px;
+    }
+}
+
