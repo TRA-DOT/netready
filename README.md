@@ -1,3 +1,4 @@
+
 # NetReady
 ### Learn IT. Build Skills. Get Career Ready.
 ![NetReady Banner](img/hero.jpg)
@@ -12,18 +13,20 @@ NetReady is a beginner-friendly information technology website designed to help 
 | Page | Description |
 | --- | --- |
 | [Home](index.html) | Introduction to NetReady and learning paths. |
-| [Networking](networking.html) | Networking fundamentals, equipment, and commands. |
-| [Cybersecurity](cybersecurity.html) | Security concepts, common threats, and prevention. |
+| [Networking](networking.html) | Networking fundamentals, equipment, VLANs, subnetting, and commands. |
+| [Cybersecurity](cybersecurity.html) | Security concepts, common threats, prevention, and a five-question quiz. |
 | [Certifications](certifications.html) | Industry certifications and learning roadmaps. |
 | [Careers](careers.html) | Information technology career opportunities. |
-| [Resources](resources.html) | Learning platforms, study materials, and progress tracking. |
+| [Resources](resources.html) | Nine learning resources and a ten-goal study tracker. |
 ## Interactive Features
 - Virtual networking command terminal
-- Cybersecurity knowledge assessment
+- Network topology diagram
+- VLAN segmentation diagram
+- Five-question cybersecurity assessment
 - IT certification path finder
 - Career interest explorer
 - Learning resource filters
-- Interactive study checklist
+- Ten-goal interactive study checklist
 - Automatically saved learning progress
 - Responsive navigation and layouts
 ## Technologies Used
@@ -44,6 +47,19 @@ I selected a dark technology-inspired color scheme to create a consistent and pr
 | Light Blue | #64D2FF |
 | Light Gray | #A8B2D1 |
 | White | #F5F7FA |
+## Website Improvements
+I expanded the networking page to include VLANs and subnetting with a visual segmentation diagram. I also increased the cybersecurity quiz from three to five questions and added more hands-on learning resources, including Linux Journey, GNS3, and Wireshark. The study checklist was expanded from eight to ten learning goals.
+## Project Structure
+- index.html
+- networking.html
+- cybersecurity.html
+- certifications.html
+- careers.html
+- resources.html
+- styles.css
+- script.js
+- README.md
+- img/
 ## Project Goals
 - Make information technology easier for beginners to understand.
 - Introduce common networking and cybersecurity concepts.
@@ -62,4 +78,5 @@ My name is Tra'veon lamar. I am an Information Technology student at Middle Geor
 - Year: 2026
 ---
 © 2026 NetReady | Designed and developed by Tra'veon lamar
+
 
