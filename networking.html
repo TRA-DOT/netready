@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Tra'veon lamar">
-    <meta name="description" content="Learn networking basics, network equipment, and common networking commands.">
+    <meta name="description" content="Learn networking basics, network equipment, VLANs, subnetting, and networking commands.">
     <title>NetReady | Networking</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -89,7 +89,7 @@
                             <strong>Computer</strong>
                         </div>
                         <div class="network-device">
-                            <span aria-hidden="true">&#128225;</span>
+                            <span aria-hidden="true">&#128246;</span>
                             <strong>Access Point</strong>
                         </div>
                         <div class="network-device">
@@ -174,9 +174,109 @@
                     </article>
                 </div>
             </section>
+            <!-- I added VLANs and subnetting to provide more practical networking information. -->
+            <section class="learning">
+                <p class="eyebrow">04 / NETWORK SEGMENTATION</p>
+                <h2>VLANs and Subnetting</h2>
+                <p>VLANs and subnetting help network administrators organize devices, manage network traffic, and support security.</p>
+                <div class="card-container">
+                    <article class="card">
+                        <span class="card-number">CONCEPT 01</span>
+                        <h3>Virtual Local Area Network (VLAN)</h3>
+                        <p>A VLAN separates devices into logical network groups, even when they are connected to the same physical switch.</p>
+                        <ul>
+                            <li>Separates broadcast traffic</li>
+                            <li>Organizes different departments</li>
+                            <li>Improves network management</li>
+                            <li>Supports security through proper access controls</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-number">CONCEPT 02</span>
+                        <h3>Subnetting</h3>
+                        <p>Subnetting divides a larger IP network into smaller networks. This helps administrators organize IP addresses and manage network resources.</p>
+                        <ul>
+                            <li>Organizes IP addresses</li>
+                            <li>Divides networks into smaller groups</li>
+                            <li>Improves address management</li>
+                            <li>Supports efficient network design</li>
+                        </ul>
+                    </article>
+                </div>
+                <h3>Example Business Network</h3>
+                <p>A business can assign different VLANs and IP subnets to its departments.</p>
+                <div class="table-container">
+                    <table>
+                        <caption>Example VLAN and subnet assignments</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Department</th>
+                                <th scope="col">VLAN ID</th>
+                                <th scope="col">Subnet</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Administration</td>
+                                <td>10</td>
+                                <td>192.168.10.0/24</td>
+                            </tr>
+                            <tr>
+                                <td>IT Department</td>
+                                <td>20</td>
+                                <td>192.168.20.0/24</td>
+                            </tr>
+                            <tr>
+                                <td>Employees</td>
+                                <td>30</td>
+                                <td>192.168.30.0/24</td>
+                            </tr>
+                            <tr>
+                                <td>Guest Wi-Fi</td>
+                                <td>40</td>
+                                <td>192.168.40.0/24</td>
+                            </tr>
+                            <tr>
+                                <td>Management</td>
+                                <td>99</td>
+                                <td>192.168.99.0/24</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- I created this diagram to show how one switch can support multiple VLANs. -->
+                <div class="vlan-diagram">
+                    <h3>One Switch, Multiple VLANs</h3>
+                    <div class="vlan-switch">Managed Network Switch</div>
+                    <div class="vlan-connection" aria-hidden="true">&darr;</div>
+                    <div class="vlan-groups">
+                        <div class="vlan-box">
+                            <strong>VLAN 10</strong>
+                            <p>Administration</p>
+                            <code>192.168.10.0/24</code>
+                        </div>
+                        <div class="vlan-box">
+                            <strong>VLAN 20</strong>
+                            <p>IT Department</p>
+                            <code>192.168.20.0/24</code>
+                        </div>
+                        <div class="vlan-box">
+                            <strong>VLAN 30</strong>
+                            <p>Employees</p>
+                            <code>192.168.30.0/24</code>
+                        </div>
+                        <div class="vlan-box">
+                            <strong>VLAN 40</strong>
+                            <p>Guest Wi-Fi</p>
+                            <code>192.168.40.0/24</code>
+                        </div>
+                    </div>
+                    <p class="small-text">Devices in different VLANs normally require routing to communicate with each other.</p>
+                </div>
+            </section>
             <!-- I used a table to compare common networking commands. -->
             <section class="learning">
-                <p class="eyebrow">04 / COMMAND LINE</p>
+                <p class="eyebrow">05 / COMMAND LINE</p>
                 <h2>Basic Networking Commands</h2>
                 <p>IT professionals use these Windows commands to identify and troubleshoot network problems.</p>
                 <div class="table-container">
@@ -211,7 +311,7 @@
             </section>
             <!-- I added an interactive terminal so visitors can practice commands. -->
             <section class="learning">
-                <p class="eyebrow">05 / HANDS-ON LAB</p>
+                <p class="eyebrow">06 / HANDS-ON LAB</p>
                 <h2>Virtual Network Lab</h2>
                 <p>Select a command and see an example of its output.</p>
                 <div class="terminal">
@@ -253,3 +353,4 @@ Ready to run a command...</pre>
     </div>
 </body>
 </html>
+
