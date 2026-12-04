@@ -457,3 +457,159 @@ th {
         transition: none;
     }
 }
+
+/* I created a smaller hero section for my content pages. */
+.page-hero {
+    padding: 60px 25px;
+}
+.network-section {
+    padding: 30px 0;
+}
+/* I used Flexbox to create a visual network diagram. */
+.network-diagram {
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+    padding: 30px 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.network-device {
+    background-color: #07111F;
+    border: 1px solid #00A8E8;
+    border-radius: 8px;
+    padding: 15px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.3s;
+}
+.network-device:hover {
+    box-shadow: 0 0 20px rgba(0, 168, 232, 0.4);
+}
+.network-device span {
+    font-size: 30px;
+}
+.network-device strong {
+    color: #64D2FF;
+    font-size: 14px;
+}
+.network-arrow {
+    color: #64D2FF;
+    font-size: 28px;
+    padding: 5px;
+}
+.network-endpoints {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+/* I styled the networking command table. */
+table caption {
+    color: #A8B2D1;
+    padding: 10px;
+    text-align: left;
+}
+td code {
+    color: #64D2FF;
+    font-size: 14px;
+}
+/* I created a terminal design for my interactive networking lab. */
+.terminal {
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #07111F;
+}
+.terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #10233F;
+    padding: 15px;
+}
+.terminal-header strong {
+    margin-left: auto;
+    color: #64D2FF;
+    font-size: 14px;
+}
+.terminal-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+.red {
+    background-color: #FF605C;
+}
+.yellow {
+    background-color: #FFBD44;
+}
+.green {
+    background-color: #00CA4E;
+}
+.terminal-body {
+    padding: 20px;
+}
+.terminal-body label {
+    color: #64D2FF;
+    font-weight: bold;
+}
+.terminal-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+select {
+    background-color: #10233F;
+    color: #F5F7FA;
+    border: 1px solid #00A8E8;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    max-width: 100%;
+}
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+select:focus-visible {
+    outline: 3px solid #64D2FF;
+    outline-offset: 4px;
+}
+#terminal-output {
+    background-color: #000000;
+    color: #64FF9C;
+    border-radius: 8px;
+    padding: 20px;
+    min-height: 200px;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+.small-text {
+    font-size: 13px;
+}
+/* I adjusted the network diagram and terminal for mobile devices. */
+@media screen and (max-width: 750px) {
+    .network-device {
+        width: 130px;
+    }
+    .terminal-controls {
+        flex-direction: column;
+    }
+    .terminal-body {
+        padding: 15px;
+    }
+    #terminal-output {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
+
