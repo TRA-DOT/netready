@@ -7,11 +7,12 @@ Light Blue - #64D2FF
 Light Gray - #A8B2D1
 White - #F5F7FA
 */
-
 {
     box-sizing: border-box;
 }
-
+html {
+    scroll-behavior: smooth;
+}
 body {
     margin: 0;
     background-color: #07111F;
@@ -19,54 +20,45 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.7;
 }
-
 #wrapper {
     max-width: 1100px;
     margin: auto;
     padding: 0 20px;
 }
-
 h1, h2, h3 {
     line-height: 1.3;
 }
-
 h2 {
     color: #64D2FF;
     font-size: 32px;
     margin-top: 10px;
 }
-
 h3 {
     color: #64D2FF;
     font-size: 23px;
 }
-
 p {
     color: #A8B2D1;
 }
-
 a {
     color: #64D2FF;
 }
-
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible {
     outline: 3px solid #64D2FF;
     outline-offset: 4px;
 }
-
 img {
     max-width: 100%;
     height: auto;
 }
-
 /* I styled the header to give NetReady its own identity. */
 header {
     padding: 30px 0;
     text-align: center;
 }
-
 .logo {
     color: #F5F7FA;
     font-size: 48px;
@@ -74,24 +66,20 @@ header {
     letter-spacing: -2px;
     text-decoration: none;
 }
-
 .logo span {
     color: #00A8E8;
 }
-
 header p {
     margin: 0;
     font-size: 15px;
     letter-spacing: 1px;
 }
-
 /* I used Flexbox to keep the navigation organized. */
 nav {
     background-color: #10233F;
     border: 1px solid #00A8E8;
     border-radius: 10px;
 }
-
 nav ul {
     display: flex;
     justify-content: center;
@@ -100,7 +88,6 @@ nav ul {
     margin: 0;
     padding: 8px;
 }
-
 nav a {
     display: block;
     color: #F5F7FA;
@@ -109,14 +96,12 @@ nav a {
     border-radius: 6px;
     transition: background-color 0.3s;
 }
-
 nav a:hover,
 nav a.active {
     background-color: #00A8E8;
     color: #07111F;
 }
-
-/* I created a technology-inspired background for the homepage. */
+/* I created a technology-inspired hero section for my website. */
 .hero {
     margin-top: 25px;
     padding: 85px 35px;
@@ -130,29 +115,27 @@ nav a.active {
         radial-gradient(circle at center, #10233F, #07111F);
     background-size: 35px 35px, 35px 35px, 100% 100%;
 }
-
+.page-hero {
+    padding: 60px 25px;
+}
 .eyebrow {
     color: #64D2FF;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 3px;
 }
-
 .hero h1 {
     font-size: 58px;
     margin: 20px 0;
 }
-
 .hero h1 span {
     color: #64D2FF;
 }
-
 .hero p:not(.eyebrow) {
     max-width: 650px;
     margin: 20px auto;
     font-size: 18px;
 }
-
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -160,7 +143,35 @@ nav a.active {
     gap: 15px;
     margin-top: 30px;
 }
-
+/* I added background images to give each page its own identity. */
+.home-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/hero.jpg");
+}
+.networking-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/networking.jpg");
+}
+.cybersecurity-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/cybersecurity.jpg");
+}
+.certifications-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/certifications.jpg");
+}
+.careers-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/network-admin.jpg");
+}
+.resources-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.75), rgba(7, 17, 31, 0.95)), url("img/resources.jpg");
+}
+.home-hero,
+.networking-hero,
+.cybersecurity-hero,
+.certifications-hero,
+.careers-hero,
+.resources-hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 /* I made reusable button styles for all pages. */
 .btn,
 .btn-outline {
@@ -172,17 +183,14 @@ nav a.active {
     font-weight: bold;
     transition: background-color 0.3s, transform 0.3s;
 }
-
 .btn {
     background-color: #00A8E8;
     color: #07111F;
 }
-
 .btn-outline {
     color: #64D2FF;
     background-color: transparent;
 }
-
 .btn:hover,
 .btn-outline:hover {
     background-color: #64D2FF;
@@ -190,8 +198,21 @@ nav a.active {
     color: #07111F;
     transform: translateY(-3px);
 }
-
-/* I added a small status indicator to match the technology theme. */
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+select {
+    background-color: #10233F;
+    color: #F5F7FA;
+    border: 1px solid #00A8E8;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    max-width: 100%;
+}
+/* I added a status indicator to match the technology theme. */
 .system-status {
     display: flex;
     align-items: center;
@@ -201,26 +222,22 @@ nav a.active {
     color: #A8B2D1;
     font-size: 13px;
 }
-
 .status-dot {
     width: 10px;
     height: 10px;
     background-color: #64D2FF;
     border-radius: 50%;
     box-shadow: 0 0 10px #00A8E8;
-    animation: pulse 2s infinite;
+    animation: pulse 2s 3;
 }
-
 @keyframes pulse {
     0%, 100% {
         opacity: 1;
     }
-
     50% {
         opacity: 0.4;
     }
 }
-
 /* I used Flexbox to display the website statistics in columns. */
 .stats {
     display: flex;
@@ -229,42 +246,39 @@ nav a.active {
     margin: 25px 0;
     padding: 20px 0;
 }
-
 .stat {
     flex: 1;
     text-align: center;
     border-right: 1px solid #A8B2D1;
+    padding: 0 8px;
 }
-
 .stat:last-child {
     border-right: none;
 }
-
 .stat strong {
     color: #64D2FF;
     font-size: 36px;
 }
-
 .stat p {
     margin: 0;
     font-size: 14px;
 }
-
-/* I added spacing between the main content sections. */
+/* I added spacing between my main content sections. */
 .intro,
 .learning,
-.next-steps {
+.next-steps,
+.network-section {
     padding: 35px 0;
 }
-
 .intro {
     max-width: 850px;
 }
-
 .intro p {
     font-size: 17px;
 }
-
+.intro ul {
+    color: #A8B2D1;
+}
 /* I used Flexbox to create responsive learning cards. */
 .card-container {
     display: flex;
@@ -272,7 +286,6 @@ nav a.active {
     gap: 20px;
     margin-top: 25px;
 }
-
 .card {
     display: flex;
     flex-direction: column;
@@ -284,37 +297,30 @@ nav a.active {
     border-radius: 12px;
     transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
 }
-
 .card:hover {
     transform: translateY(-6px);
     border-color: #00A8E8;
     box-shadow: 0 0 20px rgba(0, 168, 232, 0.25);
 }
-
 .card-number {
     font-size: 11px;
     letter-spacing: 2px;
     color: #A8B2D1;
 }
-
 .card-icon {
     font-size: 40px;
     margin-top: 15px;
 }
-
 .card h3 {
     margin-bottom: 5px;
 }
-
 .card ul {
     padding-left: 20px;
     color: #A8B2D1;
 }
-
 .card li {
     margin-bottom: 7px;
 }
-
 .card-link {
     display: block;
     font-weight: bold;
@@ -322,20 +328,53 @@ nav a.active {
     margin-top: auto;
     padding-top: 15px;
 }
-
 .card-link:hover {
     text-decoration: underline;
 }
-
 .feature-card {
     flex-basis: 400px;
 }
-
 .feature-card .btn-outline {
     align-self: flex-start;
     margin-top: auto;
 }
-
+/* I styled my images to match the rest of the website. */
+.feature-image {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #00A8E8;
+    margin: 20px 0;
+}
+.card-image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+    border: 1px solid #2C5375;
+}
+.career-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card:hover .card-image {
+    border-color: #00A8E8;
+}
+figure {
+    margin: 20px 0;
+}
+figcaption {
+    color: #A8B2D1;
+    font-size: 13px;
+    text-align: center;
+}
 /* I created a callout to encourage visitors to continue learning. */
 .callout {
     text-align: center;
@@ -345,15 +384,12 @@ nav a.active {
     border: 1px solid #00A8E8;
     border-radius: 12px;
 }
-
 .callout h2 {
     color: #F5F7FA;
 }
-
 .callout .btn {
     margin-top: 15px;
 }
-
 /* I kept the footer consistent with the website branding. */
 footer {
     text-align: center;
@@ -361,109 +397,45 @@ footer {
     border-top: 1px solid #00A8E8;
     margin-top: 40px;
 }
-
 .footer-logo {
     font-size: 25px;
     font-weight: bold;
     text-decoration: none;
 }
-
 footer p {
     font-size: 13px;
     margin: 5px 0;
 }
-
 /* I added reusable table styles for my content pages. */
 .table-container {
     overflow-x: auto;
 }
-
 table {
     width: 100%;
     border-collapse: collapse;
     margin: 20px 0;
     background-color: #10233F;
 }
-
 th, td {
     padding: 15px;
     border: 1px solid #2C5375;
     text-align: left;
 }
-
 th {
     background-color: #00A8E8;
     color: #07111F;
 }
-
-/* I added a media query so the website works on smaller screens. */
-@media screen and (max-width: 750px) {
-    #wrapper {
-        padding: 0 15px;
-    }
-
-    .logo {
-        font-size: 38px;
-    }
-
-    nav ul {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .hero {
-        padding: 50px 20px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .hero p:not(.eyebrow) {
-        font-size: 16px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .card-container {
-        flex-direction: column;
-    }
-
-    .card,
-    .feature-card {
-        flex-basis: auto;
-    }
-
-    .stat strong {
-        font-size: 25px;
-    }
-
-    .stat p {
-        font-size: 12px;
-    }
-
-    h2 {
-        font-size: 26px;
-    }
+table caption {
+    color: #A8B2D1;
+    padding: 10px;
+    text-align: left;
 }
-
-/* I reduced animations for visitors who prefer less motion. */
-@media (prefers-reduced-motion: reduce) {
-    * {
-        animation: none;
-        transition: none;
-    }
+td code {
+    color: #64D2FF;
+    font-size: 14px;
 }
-
-/* I created a smaller hero section for my content pages. */
-.page-hero {
-    padding: 60px 25px;
-}
-.network-section {
-    padding: 30px 0;
+.small-text {
+    font-size: 13px;
 }
 /* I used Flexbox to create a visual network diagram. */
 .network-diagram {
@@ -508,15 +480,58 @@ th {
     justify-content: center;
     gap: 15px;
 }
-/* I styled the networking command table. */
-table caption {
-    color: #A8B2D1;
-    padding: 10px;
-    text-align: left;
+/* I created a visual diagram to explain VLAN segmentation. */
+.vlan-diagram {
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin: 25px 0;
+    text-align: center;
 }
-td code {
+.vlan-switch {
+    background-color: #07111F;
     color: #64D2FF;
-    font-size: 14px;
+    border: 2px solid #00A8E8;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 400px;
+    margin: auto;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(0, 168, 232, 0.2);
+}
+.vlan-connection {
+    color: #64D2FF;
+    font-size: 35px;
+    padding: 10px;
+}
+.vlan-groups {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.vlan-box {
+    flex: 1 1 180px;
+    background-color: #07111F;
+    border: 1px solid #00A8E8;
+    border-radius: 8px;
+    padding: 20px 10px;
+    transition: box-shadow 0.3s;
+}
+.vlan-box strong {
+    color: #64D2FF;
+    font-size: 20px;
+}
+.vlan-box p {
+    margin: 10px 0;
+}
+.vlan-box code {
+    color: #A8B2D1;
+    font-size: 13px;
+}
+.vlan-box:hover {
+    box-shadow: 0 0 15px rgba(0, 168, 232, 0.3);
 }
 /* I created a terminal design for my interactive networking lab. */
 .terminal {
@@ -564,24 +579,6 @@ td code {
     gap: 10px;
     margin: 15px 0;
 }
-select {
-    background-color: #10233F;
-    color: #F5F7FA;
-    border: 1px solid #00A8E8;
-    border-radius: 6px;
-    padding: 12px;
-    font-size: 16px;
-    max-width: 100%;
-}
-button {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    cursor: pointer;
-}
-select:focus-visible {
-    outline: 3px solid #64D2FF;
-    outline-offset: 4px;
-}
 #terminal-output {
     background-color: #000000;
     color: #64FF9C;
@@ -593,26 +590,6 @@ select:focus-visible {
     white-space: pre-wrap;
     overflow-wrap: break-word;
 }
-.small-text {
-    font-size: 13px;
-}
-/* I adjusted the network diagram and terminal for mobile devices. */
-@media screen and (max-width: 750px) {
-    .network-device {
-        width: 130px;
-    }
-    .terminal-controls {
-        flex-direction: column;
-    }
-    .terminal-body {
-        padding: 15px;
-    }
-    #terminal-output {
-        font-size: 12px;
-        padding: 12px;
-    }
-}
-
 /* I created letter designs to represent the CIA Triad. */
 .security-card {
     text-align: center;
@@ -750,28 +727,6 @@ input[type="radio"] {
     font-size: 18px;
     font-weight: bold;
 }
-/* I adjusted the quiz layout for smaller screens. */
-@media screen and (max-width: 750px) {
-    #security-quiz {
-        padding: 15px;
-    }
-    fieldset {
-        padding: 12px;
-    }
-    fieldset label {
-        font-size: 14px;
-        padding: 12px;
-    }
-    .quiz-buttons {
-        flex-direction: column;
-    }
-    .security-letter {
-        width: 70px;
-        height: 70px;
-        font-size: 35px;
-    }
-}
-
 /* I added certification badges to identify different learning paths. */
 .cert-badge {
     width: 100px;
@@ -794,8 +749,7 @@ input[type="radio"] {
     margin-bottom: 5px;
 }
 .cert-card ul,
-.career-info ul,
-.intro ul {
+.career-info ul {
     color: #A8B2D1;
 }
 /* I used Flexbox to create my certification roadmap. */
@@ -893,6 +847,7 @@ input[type="radio"] {
 }
 .career-visual {
     flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -988,18 +943,6 @@ input[type="radio"] {
     margin: 20px 0;
     accent-color: #00A8E8;
 }
-progress::-webkit-progress-bar {
-    background-color: #07111F;
-    border-radius: 10px;
-}
-progress::-webkit-progress-value {
-    background-color: #00A8E8;
-    border-radius: 10px;
-}
-progress::-moz-progress-bar {
-    background-color: #00A8E8;
-    border-radius: 10px;
-}
 .study-list {
     display: flex;
     flex-direction: column;
@@ -1030,36 +973,86 @@ progress::-moz-progress-bar {
     color: #64D2FF;
     font-weight: bold;
 }
-/* I added reusable image styles for my website. */
-.feature-image {
-    display: block;
-    width: 100%;
-    max-height: 400px;
-    object-fit: cover;
-    border-radius: 12px;
-    border: 1px solid #00A8E8;
-    margin: 20px 0;
-}
-.card-image {
-    display: block;
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
-figure {
-    margin: 20px 0;
-}
-figcaption {
-    color: #A8B2D1;
-    font-size: 13px;
-    text-align: center;
-}
-/* I adjusted the remaining pages for mobile screens. */
+/* I combined my responsive styles to keep my website organized on smaller screens. */
 @media screen and (max-width: 750px) {
+    #wrapper {
+        padding: 0 15px;
+    }
+    .logo {
+        font-size: 38px;
+    }
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero {
+        padding: 50px 20px;
+    }
     .page-hero {
         padding: 45px 20px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    .hero p:not(.eyebrow) {
+        font-size: 16px;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card-container {
+        flex-direction: column;
+    }
+    .card,
+    .feature-card {
+        flex-basis: auto;
+    }
+    .stat strong {
+        font-size: 25px;
+    }
+    .stat p {
+        font-size: 12px;
+    }
+    h2 {
+        font-size: 26px;
+    }
+    .network-device {
+        width: 130px;
+    }
+    .vlan-diagram {
+        padding: 20px 15px;
+    }
+    .vlan-box {
+        flex-basis: 100%;
+    }
+    .terminal-controls {
+        flex-direction: column;
+    }
+    .terminal-body {
+        padding: 15px;
+    }
+    #terminal-output {
+        font-size: 12px;
+        padding: 12px;
+    }
+    #security-quiz {
+        padding: 15px;
+    }
+    fieldset {
+        padding: 12px;
+    }
+    fieldset label {
+        font-size: 14px;
+        padding: 12px;
+    }
+    .quiz-buttons {
+        flex-direction: column;
+    }
+    .security-letter {
+        width: 70px;
+        height: 70px;
+        font-size: 35px;
     }
     .roadmap {
         padding: 15px;
@@ -1106,69 +1099,6 @@ figcaption {
     .feature-image {
         max-height: 250px;
     }
-}
-/* I made sure all my animations respect reduced motion preferences. */
-@media (prefers-reduced-motion: reduce) {
-    * {
-        animation: none;
-        transition: none;
-    }
-}
-
-/* I added background images to give each page its own identity. */
-.home-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.65), rgba(7, 17, 31, 0.95)), url("img/hero.jpg");
-}
-.networking-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/networking.jpg");
-}
-.cybersecurity-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/cybersecurity.jpg");
-}
-.certifications-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/certifications.jpg");
-}
-.careers-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/network-admin.jpg");
-}
-.resources-hero {
-    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/resources.jpg");
-}
-.home-hero,
-.networking-hero,
-.cybersecurity-hero,
-.certifications-hero,
-.careers-hero,
-.resources-hero {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-/* I styled my images to match the learning cards. */
-.card-image {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin: 15px 0;
-    border: 1px solid #2C5375;
-}
-.career-image {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
-.card:hover .card-image {
-    border-color: #00A8E8;
-}
-/* I added smooth scrolling for my learning sections. */
-html {
-    scroll-behavior: smooth;
-}
-/* I adjusted my images for smaller screens. */
-@media screen and (max-width: 750px) {
     .card-image {
         height: 200px;
     }
@@ -1176,9 +1106,13 @@ html {
         height: 220px;
     }
 }
+/* I adjusted animations for visitors who prefer less motion. */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
+    * {
+        animation: none;
+        transition: none;
+    }
 }
-
