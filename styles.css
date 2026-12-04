@@ -1115,3 +1115,70 @@ figcaption {
     }
 }
 
+/* I added background images to give each page its own identity. */
+.home-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.65), rgba(7, 17, 31, 0.95)), url("img/hero.jpg");
+}
+.networking-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/networking.jpg");
+}
+.cybersecurity-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/cybersecurity.jpg");
+}
+.certifications-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/certifications.jpg");
+}
+.careers-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/network-admin.jpg");
+}
+.resources-hero {
+    background-image: linear-gradient(rgba(7, 17, 31, 0.70), rgba(7, 17, 31, 0.95)), url("img/resources.jpg");
+}
+.home-hero,
+.networking-hero,
+.cybersecurity-hero,
+.certifications-hero,
+.careers-hero,
+.resources-hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* I styled my images to match the learning cards. */
+.card-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+    border: 1px solid #2C5375;
+}
+.career-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card:hover .card-image {
+    border-color: #00A8E8;
+}
+/* I added smooth scrolling for my learning sections. */
+html {
+    scroll-behavior: smooth;
+}
+/* I adjusted my images for smaller screens. */
+@media screen and (max-width: 750px) {
+    .card-image {
+        height: 200px;
+    }
+    .career-image {
+        height: 220px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
