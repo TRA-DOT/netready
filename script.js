@@ -20,3 +20,34 @@ if (clearButton && output) {
         output.textContent = "NetReady Network Lab\nReady to run a command...";
     });
 }
+
+// I added this code to calculate the cybersecurity quiz score.
+const quiz = document.getElementById("security-quiz");
+const quizResult = document.getElementById("quiz-result");
+if (quiz && quizResult) {
+    quiz.addEventListener("submit", function(event) {
+        event.preventDefault();
+        let score = 0;
+        if (quiz.question1.value === "b") {
+            score++;
+        }
+        if (quiz.question2.value === "a") {
+            score++;
+        }
+        if (quiz.question3.value === "c") {
+            score++;
+        }
+        const percentage = Math.round(score / 3 * 100);
+        if (score === 3) {
+            quizResult.textContent = "Mission Complete! You scored 3/3 (100%). Excellent work!";
+        } else if (score === 2) {
+            quizResult.textContent = "Good work! You scored 2/3 (" + percentage + "%). Keep building your security knowledge.";
+        } else {
+            quizResult.textContent = "Keep Training! You scored " + score + "/3 (" + percentage + "%). Review the security concepts and try again.";
+        }
+    });
+    // I added this so visitors can reset the quiz and try again.
+    quiz.addEventListener("reset", function() {
+        quizResult.textContent = "";
+    });
+}
