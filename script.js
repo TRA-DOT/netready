@@ -51,3 +51,121 @@ if (quiz && quizResult) {
         quizResult.textContent = "";
     });
 }
+
+// I added this code to recommend certifications based on a visitor's interests.
+const certForm = document.getElementById("cert-form");
+const certInterest = document.getElementById("cert-interest");
+const certResult = document.getElementById("cert-result");
+if (certForm && certInterest && certResult) {
+    certForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+        if (certInterest.value === "support") {
+            certResult.textContent = "Recommended Path: CompTIA A+. Start by learning computer hardware, operating systems, and technical troubleshooting.";
+        } else if (certInterest.value === "networking") {
+            certResult.textContent = "Recommended Path: Network+ or Cisco CCNA. Focus on IP addressing, routing, switching, and network troubleshooting.";
+        } else if (certInterest.value === "security") {
+            certResult.textContent = "Recommended Path: CompTIA Security+. Build your networking knowledge and study cybersecurity fundamentals.";
+        } else if (certInterest.value === "cloud") {
+            certResult.textContent = "Recommended Path: Microsoft Azure Fundamentals. Start by learning cloud computing concepts and services.";
+        }
+    });
+}
+// I added this code to help visitors explore possible IT careers.
+const careerForm = document.getElementById("career-form");
+const careerInterest = document.getElementById("career-interest");
+const careerResult = document.getElementById("career-result");
+if (careerForm && careerInterest && careerResult) {
+    careerForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+        if (careerInterest.value === "networking") {
+            careerResult.textContent = "Explore Network Administration! You may enjoy configuring network devices, troubleshooting connections, and maintaining computer networks.";
+        } else if (careerInterest.value === "security") {
+            careerResult.textContent = "Explore Cybersecurity! You may enjoy investigating security threats, protecting information, and monitoring computer systems.";
+        } else if (careerInterest.value === "support") {
+            careerResult.textContent = "Explore IT Support! You may enjoy helping users, troubleshooting computers, and solving technical problems.";
+        }
+    });
+}
+// I added resource filters so visitors can find learning materials more easily.
+const filterButtons = document.querySelectorAll(".filter-btn");
+const resourceCards = document.querySelectorAll(".resource-card");
+filterButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        const category = button.getAttribute("data-filter");
+        filterButtons.forEach(function(item) {
+            item.classList.remove("selected");
+            item.setAttribute("aria-pressed", "false");
+        });
+        button.classList.add("selected");
+        button.setAttribute("aria-pressed", "true");
+        resourceCards.forEach(function(card) {
+            const cardCategory = card.getAttribute("data-category");
+            if (category === "all" || category === cardCategory) {
+                card.hidden = false;
+            } else {
+                card.hidden = true;
+            }
+        });
+    });
+});
+// I added this code to calculate and display learning progress.
+const studyChecks = document.querySelectorAll(".study-check");
+const studyProgress = document.getElementById("study-progress");
+const progressText = document.getElementById("progress-text");
+const studyMessage = document.getElementById("study-message");
+const resetProgress = document.getElementById("reset-progress");
+function updateProgress() {
+    let completed = 0;
+    studyChecks.forEach(function(check) {
+        if (check.checked) {
+            completed++;
+        }
+    });
+    const progress = Math.round(completed / studyChecks.length * 100);
+    studyProgress.value = progress;
+    progressText.textContent = progress + "%";
+    if (progress === 100) {
+        studyMessage.textContent = "Mission Complete! You finished every learning goal.";
+    } else if (progress >= 50) {
+        studyMessage.textContent = "Great progress! Keep building your IT knowledge.";
+    } else if (progress > 0) {
+        studyMessage.textContent = "Good start! You completed " + completed + " of " + studyChecks.length + " learning goals.";
+    } else {
+        studyMessage.textContent = "Your learning journey starts here.";
+    }
+}
+// I used local storage to save completed learning goals in the visitor's browser.
+function saveProgress() {
+    studyChecks.forEach(function(check) {
+        try {
+            localStorage.setItem("netready-" + check.value, check.checked);
+        } catch (error) {
+            // I allowed the checklist to work even if browser storage is unavailable.
+        }
+    });
+}
+// I added this so saved progress returns when the visitor opens the page again.
+if (studyChecks.length > 0 && studyProgress && progressText && studyMessage) {
+    studyChecks.forEach(function(check) {
+        try {
+            check.checked = localStorage.getItem("netready-" + check.value) === "true";
+        } catch (error) {
+            check.checked = false;
+        }
+        check.addEventListener("change", function() {
+            updateProgress();
+            saveProgress();
+        });
+    });
+    updateProgress();
+}
+// I created a reset button to clear completed learning goals.
+if (resetProgress && studyProgress && progressText && studyMessage && studyChecks.length > 0) {
+    resetProgress.addEventListener("click", function() {
+        studyChecks.forEach(function(check) {
+            check.checked = false;
+        });
+        updateProgress();
+        saveProgress();
+    });
+}
