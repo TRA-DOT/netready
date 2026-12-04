@@ -7,7 +7,7 @@ Light Blue - #64D2FF
 Light Gray - #A8B2D1
 White - #F5F7FA
 */
-{
+*{
     box-sizing: border-box;
 }
 html {
