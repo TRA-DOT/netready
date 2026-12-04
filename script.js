@@ -10,40 +10,45 @@ if (runButton && command && output) {
         } else if (command.value === "ipconfig") {
             output.textContent = "C:\\NetReady> ipconfig\n\nWindows IP Configuration\n\nEthernet Adapter:\nIPv4 Address: 192.168.1.10\nSubnet Mask: 255.255.255.0\nDefault Gateway: 192.168.1.1";
         } else if (command.value === "tracert") {
-            output.textContent = "C:\\NetReady> tracert example.com\n\nTracing route to example.com\n\n1    1 ms    192.168.1.1\n2    8 ms    198.51.100.1\n3   15 ms    203.0.113.10\n\nTrace complete.";
+            output.textContent = "C:\\NetReady> tracert example.com\n\nTracing simulated route to example.com\n\n1    1 ms    192.168.1.1\n2    8 ms    198.51.100.1\n3   15 ms    203.0.113.10\n\nTrace complete.";
         }
     });
 }
-// I added a clear button to reset the terminal.
+// I added a clear button to reset the networking terminal.
 if (clearButton && output) {
     clearButton.addEventListener("click", function() {
         output.textContent = "NetReady Network Lab\nReady to run a command...";
     });
 }
-
-// I added this code to calculate the cybersecurity quiz score.
+// I updated my cybersecurity quiz to calculate scores for five questions.
 const quiz = document.getElementById("security-quiz");
 const quizResult = document.getElementById("quiz-result");
 if (quiz && quizResult) {
     quiz.addEventListener("submit", function(event) {
         event.preventDefault();
         let score = 0;
-        if (quiz.question1.value === "b") {
+        if (quiz.elements["question1"].value === "b") {
             score++;
         }
-        if (quiz.question2.value === "a") {
+        if (quiz.elements["question2"].value === "a") {
             score++;
         }
-        if (quiz.question3.value === "c") {
+        if (quiz.elements["question3"].value === "c") {
             score++;
         }
-        const percentage = Math.round(score / 3 * 100);
-        if (score === 3) {
-            quizResult.textContent = "Mission Complete! You scored 3/3 (100%). Excellent work!";
-        } else if (score === 2) {
-            quizResult.textContent = "Good work! You scored 2/3 (" + percentage + "%). Keep building your security knowledge.";
+        if (quiz.elements["question4"].value === "b") {
+            score++;
+        }
+        if (quiz.elements["question5"].value === "a") {
+            score++;
+        }
+        const percentage = Math.round(score / 5 * 100);
+        if (score === 5) {
+            quizResult.textContent = "Mission Complete! You scored 5/5 (100%). Excellent work!";
+        } else if (score >= 3) {
+            quizResult.textContent = "Good work! You scored " + score + "/5 (" + percentage + "%). Keep building your security knowledge.";
         } else {
-            quizResult.textContent = "Keep Training! You scored " + score + "/3 (" + percentage + "%). Review the security concepts and try again.";
+            quizResult.textContent = "Keep Training! You scored " + score + "/5 (" + percentage + "%). Review the security concepts and try again.";
         }
     });
     // I added this so visitors can reset the quiz and try again.
@@ -51,7 +56,6 @@ if (quiz && quizResult) {
         quizResult.textContent = "";
     });
 }
-
 // I added this code to recommend certifications based on a visitor's interests.
 const certForm = document.getElementById("cert-form");
 const certInterest = document.getElementById("cert-interest");
@@ -134,7 +138,7 @@ function updateProgress() {
         studyMessage.textContent = "Your learning journey starts here.";
     }
 }
-// I used local storage to save completed learning goals in the visitor's browser.
+// I used local storage to save learning goals in the visitor's browser.
 function saveProgress() {
     studyChecks.forEach(function(check) {
         try {
