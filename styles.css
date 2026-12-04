@@ -8,221 +8,452 @@ Light Gray - #A8B2D1
 White - #F5F7FA
 */
 
-/* I used this so padding and borders do not change the width of my elements */
-* {
+{
     box-sizing: border-box;
 }
-/* I set the main background color, text color, font, margin, and padding here */
+
 body {
+    margin: 0;
     background-color: #07111F;
     color: #F5F7FA;
     font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 20px;
+    line-height: 1.7;
 }
-/* I centered my website and gave it a maximum width */
-.wrapper {
+
+#wrapper {
     max-width: 1100px;
-    margin: 0 auto;
-    background-color: #10233F;
-    border: 2px solid #00A8E8;
+    margin: auto;
+    padding: 0 20px;
 }
-/* I styled my header with a dark background and centered the text */
-header {
-    background-color: #07111F;
-    text-align: center;
-    padding: 35px 20px;
+
+h1, h2, h3 {
+    line-height: 1.3;
 }
-/* I changed the color and size of my website name */
-header h1 {
+
+h2 {
     color: #64D2FF;
-    font-size: 42px;
-    margin: 0 0 10px 0;
+    font-size: 32px;
+    margin-top: 10px;
 }
-/* I changed the color of the slogan under my website name */
-header p {
+
+h3 {
+    color: #64D2FF;
+    font-size: 23px;
+}
+
+p {
     color: #A8B2D1;
-    font-size: 18px;
+}
+
+a {
+    color: #64D2FF;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #64D2FF;
+    outline-offset: 4px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* I styled the header to give NetReady its own identity. */
+header {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.logo {
+    color: #F5F7FA;
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #00A8E8;
+}
+
+header p {
     margin: 0;
+    font-size: 15px;
+    letter-spacing: 1px;
 }
-/* I gave my navigation a bright blue background */
+
+/* I used Flexbox to keep the navigation organized. */
 nav {
-    background-color: #00A8E8;
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 10px;
 }
-/* I removed the bullet points and extra spacing from my navigation list */
+
 nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
     list-style-type: none;
     margin: 0;
-    padding: 0;
-    text-align: center;
+    padding: 8px;
 }
-/* I made my navigation links sit beside each other */
-nav li {
-    display: inline-block;
-}
-/* I removed the underlines and added padding around my navigation links */
+
 nav a {
     display: block;
-    color: #07111F;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 15px 18px;
-}
-/* I changed the navigation color when someone puts the mouse over a link */
-nav a:hover {
-    background-color: #64D2FF;
-}
-/* I styled the active page link so users can see what page they are on */
-nav a.active {
-    background-color: #07111F;
     color: #F5F7FA;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
 }
-/* I added spacing around the main content of my website */
-main {
-    padding: 30px;
-}
-/* I used Flexbox to make two columns in my main introduction section */
-.hero {
-    display: flex;
-    gap: 30px;
-    align-items: center;
-    margin-bottom: 30px;
-}
-/* I made the introduction text take up more space */
-.hero-text {
-    flex: 2;
-}
-/* I made my main introduction heading stand out */
-.hero-text h2 {
-    color: #64D2FF;
-    font-size: 34px;
-    margin-top: 0;
-}
-/* I styled the button that takes users to the networking page */
-.button {
-    display: inline-block;
+
+nav a:hover,
+nav a.active {
     background-color: #00A8E8;
     color: #07111F;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 12px 20px;
-    border-radius: 8px;
 }
-/* I changed the button color when someone puts the mouse over it */
-.button:hover {
-    background-color: #64D2FF;
-}
-/* I styled the Start Here box on the right side of the page */
-.hero-card {
-    flex: 1;
-    background-color: #07111F;
-    border: 2px solid #00A8E8;
-    border-radius: 12px;
-    padding: 20px;
-}
-/* I changed the heading color inside my Start Here box */
-.hero-card h3 {
-    color: #64D2FF;
-    margin-top: 0;
-}
-/* I added spacing around my main sections */
-.section-block {
-    margin: 30px 0;
-}
-/* I styled my main section headings */
-.section-block h2 {
-    color: #64D2FF;
-    border-bottom: 2px solid #00A8E8;
-    padding-bottom: 8px;
-}
-/* I used Flexbox to put my topic cards beside each other */
-.card-row {
-    display: flex;
-    gap: 20px;
-}
-/* I styled each topic card with a border, padding, and rounded corners */
-.card {
-    flex: 1;
-    background-color: #07111F;
+
+/* I created a technology-inspired background for the homepage. */
+.hero {
+    margin-top: 25px;
+    padding: 85px 35px;
+    text-align: center;
     border: 1px solid #00A8E8;
-    border-radius: 10px;
-    padding: 20px;
+    border-radius: 16px;
+    background-color: #10233F;
+    background-image:
+        linear-gradient(rgba(0, 168, 232, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 168, 232, 0.08) 1px, transparent 1px),
+        radial-gradient(circle at center, #10233F, #07111F);
+    background-size: 35px 35px, 35px 35px, 100% 100%;
 }
-/* I changed the headings inside my cards */
-.card h3 {
+
+.eyebrow {
+    color: #64D2FF;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
     color: #64D2FF;
 }
-/* I changed the links inside my cards */
-.card a {
-    color: #00A8E8;
-    font-weight: bold;
+
+.hero p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 18px;
 }
-/* I created another two-column section for careers and resources */
-.two-column {
+
+.hero-buttons {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
     margin-top: 30px;
 }
-/* I styled both sections inside my two-column area */
-.two-column article {
-    flex: 1;
-    background-color: #07111F;
-    border: 1px solid #00A8E8;
-    border-radius: 10px;
-    padding: 20px;
-}
-/* I changed the headings inside my two-column section */
-.two-column h2 {
-    color: #64D2FF;
-}
-/* I changed the links inside my two-column section */
-.two-column a {
-    color: #00A8E8;
+
+/* I made reusable button styles for all pages. */
+.btn,
+.btn-outline {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 2px solid #00A8E8;
+    border-radius: 7px;
+    text-decoration: none;
     font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
 }
-/* I made my paragraphs easier to read */
-p {
-    line-height: 1.6;
+
+.btn {
+    background-color: #00A8E8;
+    color: #07111F;
 }
-/* I made my list items easier to read */
-li {
-    line-height: 1.6;
+
+.btn-outline {
+    color: #64D2FF;
+    background-color: transparent;
 }
-/* I styled my footer at the bottom of the website */
-footer {
-    background-color: #07111F;
+
+.btn:hover,
+.btn-outline:hover {
+    background-color: #64D2FF;
+    border-color: #64D2FF;
+    color: #07111F;
+    transform: translateY(-3px);
+}
+
+/* I added a small status indicator to match the technology theme. */
+.system-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
     color: #A8B2D1;
-    text-align: center;
-    padding: 20px;
+    font-size: 13px;
 }
-/* I added this media query so my website works better on phones */
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #64D2FF;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00A8E8;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+/* I used Flexbox to display the website statistics in columns. */
+.stats {
+    display: flex;
+    background-color: #10233F;
+    border-radius: 10px;
+    margin: 25px 0;
+    padding: 20px 0;
+}
+
+.stat {
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid #A8B2D1;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat strong {
+    color: #64D2FF;
+    font-size: 36px;
+}
+
+.stat p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* I added spacing between the main content sections. */
+.intro,
+.learning,
+.next-steps {
+    padding: 35px 0;
+}
+
+.intro {
+    max-width: 850px;
+}
+
+.intro p {
+    font-size: 17px;
+}
+
+/* I used Flexbox to create responsive learning cards. */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 280px;
+    min-width: 0;
+    padding: 25px;
+    background-color: #10233F;
+    border: 1px solid #2C5375;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #00A8E8;
+    box-shadow: 0 0 20px rgba(0, 168, 232, 0.25);
+}
+
+.card-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #A8B2D1;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card ul {
+    padding-left: 20px;
+    color: #A8B2D1;
+}
+
+.card li {
+    margin-bottom: 7px;
+}
+
+.card-link {
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+.feature-card {
+    flex-basis: 400px;
+}
+
+.feature-card .btn-outline {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* I created a callout to encourage visitors to continue learning. */
+.callout {
+    text-align: center;
+    padding: 45px 25px;
+    margin: 30px 0;
+    background-color: #10233F;
+    border: 1px solid #00A8E8;
+    border-radius: 12px;
+}
+
+.callout h2 {
+    color: #F5F7FA;
+}
+
+.callout .btn {
+    margin-top: 15px;
+}
+
+/* I kept the footer consistent with the website branding. */
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 1px solid #00A8E8;
+    margin-top: 40px;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* I added reusable table styles for my content pages. */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #10233F;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #2C5375;
+    text-align: left;
+}
+
+th {
+    background-color: #00A8E8;
+    color: #07111F;
+}
+
+/* I added a media query so the website works on smaller screens. */
 @media screen and (max-width: 750px) {
-    body {
-        padding: 8px;
+    #wrapper {
+        padding: 0 15px;
     }
-    .wrapper {
-        width: 100%;
+
+    .logo {
+        font-size: 38px;
     }
-    header h1 {
-        font-size: 32px;
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
     }
-    /* I changed my navigation links so they stack on smaller screens */
-    nav li {
-        display: block;
-    }
-    /* I changed my introduction into one column on smaller screens */
+
     .hero {
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p:not(.eyebrow) {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-container {
         flex-direction: column;
     }
-    /* I changed my cards into one column on smaller screens */
-    .card-row {
-        flex-direction: column;
+
+    .card,
+    .feature-card {
+        flex-basis: auto;
     }
-    /* I changed the careers and resources section into one column */
-    .two-column {
-        flex-direction: column;
+
+    .stat strong {
+        font-size: 25px;
     }
-    main {
-        padding: 15px;
+
+    .stat p {
+        font-size: 12px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
+
+/* I reduced animations for visitors who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none;
+        transition: none;
     }
 }
