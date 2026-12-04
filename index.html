@@ -1,28 +1,25 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <!-- I added this so my website works better on phones and smaller screens -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- I gave my homepage a title that matches my website name -->
-    <title>NetReady - Home</title>
-    <!-- I connected my external CSS file here so all of my styling stays in one file -->
+    <meta name="description" content="NetReady helps beginners learn networking, cybersecurity, IT certifications, and technology career paths.">
+    <meta name="author" content="Tra'veon lamar">
+    <title>NetReady | Home</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- I used a wrapper to keep all of my website content together -->
-    <div class="wrapper">
-        <!-- I added a header for my website name and slogan -->
+    <div id="wrapper">
+        <!-- I created the header to display the website name and slogan. -->
         <header>
-            <div class="brand">
-                <h1>NetReady</h1>
-                <p>Learn IT. Build Skills. Get Career Ready.</p>
-            </div>
+            <a href="index.html" class="logo">Net<span>Ready</span></a>
+            <p>Learn IT. Build Skills. Get Career Ready.</p>
         </header>
-        <!-- I created a navigation menu so users can move between all of my pages -->
-        <nav>
+        <!-- I used the same navigation on each page. -->
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <li><a href="networking.html">Networking</a></li>
                 <li><a href="cybersecurity.html">Cybersecurity</a></li>
                 <li><a href="certifications.html">Certifications</a></li>
@@ -30,65 +27,117 @@
                 <li><a href="resources.html">Resources</a></li>
             </ul>
         </nav>
-        <!-- I used main for the main content on my homepage -->
         <main>
-            <!-- I created this section to introduce users to the purpose of NetReady -->
+            <!-- I added a hero section to introduce visitors to NetReady. -->
             <section class="hero">
-                <div class="hero-text">
-                    <h2>Begin Your IT Journey</h2>
-                    <p>NetReady is a beginner-friendly website designed to make networking, cybersecurity, certifications, and IT careers easier to understand.</p>
-                    <!-- I added this button so users can go straight to the networking page -->
-                    <a class="button" href="networking.html">Start Learning</a>
+                <p class="eyebrow">CONNECT. LEARN. PROTECT. ADVANCE.</p>
+                <h1>Learn IT. Build Skills.<br><span>Get Career Ready.</span></h1>
+                <p>Technology connects the world. NetReady helps you understand how it works, how to protect it, and how to build a career in information technology.</p>
+                <div class="hero-buttons">
+                    <a href="networking.html" class="btn">Start Learning &rarr;</a>
+                    <a href="careers.html" class="btn-outline">Explore Careers</a>
                 </div>
-                <!-- I added this section to show users some of the topics they can learn about -->
-                <aside class="hero-card">
-                    <h3>Start Here</h3>
-                    <p>Learn the basics first, then build toward the IT path that interests you most.</p>
-                    <ul>
-                        <li>Networking basics</li>
-                        <li>Cybersecurity concepts</li>
-                        <li>Certification paths</li>
-                        <li>IT career options</li>
-                    </ul>
-                </aside>
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    Learning platform online
+                </div>
             </section>
-            <!-- I created this section to show the main topics available on my website -->
-            <section class="section-block">
-                <h2>Explore NetReady</h2>
-                <div class="card-row">
+            <!-- I added these statistics to show what the website offers. -->
+            <div class="stats">
+                <div class="stat">
+                    <strong>05</strong>
+                    <p>Learning Topics</p>
+                </div>
+                <div class="stat">
+                    <strong>03</strong>
+                    <p>Career Paths</p>
+                </div>
+                <div class="stat">
+                    <strong>100%</strong>
+                    <p>Beginner Friendly</p>
+                </div>
+            </div>
+            <!-- I created this section to explain the purpose of NetReady. -->
+            <section class="intro">
+                <p class="eyebrow">MISSION 01</p>
+                <h2>Welcome to NetReady</h2>
+                <p>Getting started in information technology can feel overwhelming. NetReady makes learning IT easier by breaking down important concepts into simple explanations, practical examples, and useful resources.</p>
+                <p>Whether you are a student, exploring a new career, or interested in technology, this website will help you build a strong foundation.</p>
+            </section>
+            <!-- I used cards to organize the main learning topics. -->
+            <section class="learning">
+                <p class="eyebrow">MISSION 02</p>
+                <h2>Choose Your Learning Path</h2>
+                <p>Start with the fundamentals and work toward your goals.</p>
+                <div class="card-container">
                     <article class="card">
+                        <span class="card-number">01 / NETWORKING</span>
+                        <div class="card-icon" aria-hidden="true">&#127760;</div>
                         <h3>Networking</h3>
-                        <p>Learn about networks, switches, routers, IP addresses, VLANs, and basic commands.</p>
-                        <a href="networking.html">Learn Networking</a>
+                        <p>Discover how computers communicate, how networks operate, and how devices connect.</p>
+                        <ul>
+                            <li>Networking basics</li>
+                            <li>Network equipment</li>
+                            <li>Basic networking commands</li>
+                        </ul>
+                        <a href="networking.html" class="card-link">Explore Networking &rarr;</a>
                     </article>
                     <article class="card">
+                        <span class="card-number">02 / SECURITY</span>
+                        <div class="card-icon" aria-hidden="true">&#128737;</div>
                         <h3>Cybersecurity</h3>
-                        <p>Learn security basics, common threats, important terminology, and ways systems are protected.</p>
-                        <a href="cybersecurity.html">Learn Cybersecurity</a>
+                        <p>Learn how to protect computer systems, networks, and personal information.</p>
+                        <ul>
+                            <li>Security fundamentals</li>
+                            <li>Common cyber threats</li>
+                            <li>Safe online practices</li>
+                        </ul>
+                        <a href="cybersecurity.html" class="card-link">Explore Cybersecurity &rarr;</a>
                     </article>
                     <article class="card">
+                        <span class="card-number">03 / CERTIFICATIONS</span>
+                        <div class="card-icon" aria-hidden="true">&#127942;</div>
                         <h3>Certifications</h3>
-                        <p>Explore beginner and intermediate certifications such as CompTIA Security+ and Cisco CCNA.</p>
-                        <a href="certifications.html">View Certifications</a>
+                        <p>Explore industry certifications that can help you develop and demonstrate your IT skills.</p>
+                        <ul>
+                            <li>CompTIA Security+</li>
+                            <li>Cisco CCNA</li>
+                            <li>CompTIA A+</li>
+                        </ul>
+                        <a href="certifications.html" class="card-link">Explore Certifications &rarr;</a>
                     </article>
                 </div>
             </section>
-            <!-- I created two more sections for careers and learning resources -->
-            <section class="two-column">
-                <article>
-                    <h2>Explore IT Careers</h2>
-                    <p>Learn about jobs such as IT Support Specialist, Network Administrator, Systems Administrator, and Cybersecurity Analyst.</p>
-                    <a href="careers.html">Explore Careers</a>
-                </article>
-                <article>
-                    <h2>Learning Resources</h2>
-                    <p>Find beginner-friendly learning platforms and resources that can help you practice and continue building technical skills.</p>
-                    <a href="resources.html">View Resources</a>
-                </article>
+            <!-- I added these sections to help visitors plan their next steps. -->
+            <section class="next-steps">
+                <p class="eyebrow">MISSION 03</p>
+                <h2>Build Your Future</h2>
+                <div class="card-container">
+                    <article class="card feature-card">
+                        <div class="card-icon" aria-hidden="true">&#128188;</div>
+                        <h3>Find Your IT Career</h3>
+                        <p>Explore career opportunities in network administration, cybersecurity, and technical support.</p>
+                        <a href="careers.html" class="btn-outline">View Career Paths &rarr;</a>
+                    </article>
+                    <article class="card feature-card">
+                        <div class="card-icon" aria-hidden="true">&#128218;</div>
+                        <h3>Keep Learning</h3>
+                        <p>Find useful online platforms, training materials, and hands-on learning opportunities.</p>
+                        <a href="resources.html" class="btn-outline">View Resources &rarr;</a>
+                    </article>
+                </div>
+            </section>
+            <section class="callout">
+                <p class="eyebrow">YOUR NEXT MOVE</p>
+                <h2>Every IT Professional Started Somewhere.</h2>
+                <p>Build your knowledge one step at a time. Your technology journey starts here.</p>
+                <a href="networking.html" class="btn">Begin Your Journey &rarr;</a>
             </section>
         </main>
-        <!-- I added a footer at the bottom of my website -->
+        <!-- I included my name and course information in the footer. -->
         <footer>
+            <a href="index.html" class="footer-logo">NetReady</a>
+            <p>Designed and developed by Tra'veon lamar</p>
             <p>&copy; 2026 NetReady | ITEC 2380 Final Project</p>
         </footer>
     </div>
