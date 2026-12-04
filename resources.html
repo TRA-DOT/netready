@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Tra'veon lamar">
-    <meta name="description" content="Find useful IT learning resources, networking labs, cybersecurity training, and study materials.">
+    <meta name="description" content="Find useful IT learning resources, networking labs, Linux training, cybersecurity training, and study materials.">
     <title>NetReady | Resources</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -37,7 +37,7 @@
                 <p class="eyebrow">01 / YOUR LEARNING TOOLKIT</p>
                 <h2>Continue Your IT Journey</h2>
                 <p>Learning information technology takes practice and consistency. Online courses, virtual labs, and study materials allow beginners to develop skills and gain experience at their own pace.</p>
-                <p>I created this resource page to help visitors find useful platforms for networking, cybersecurity, certifications, and professional development.</p>
+                <p>I created this resource page to help visitors find useful platforms for networking, cybersecurity, certifications, Linux, and professional development.</p>
                 <figure>
                     <img src="img/resources.jpg" alt="Laptop and study materials for online technology training" class="feature-image" loading="lazy">
                     <figcaption>Online learning and regular practice can help build technical skills.</figcaption>
@@ -127,9 +127,46 @@
                         </ul>
                         <a href="https://overthewire.org/wargames/" class="card-link" target="_blank" rel="noopener">Visit OverTheWire &rarr;</a>
                     </article>
+                    <!-- I expanded my resource library to include Linux and additional networking tools. -->
+                    <article class="card resource-card" data-category="general">
+                        <span class="security-tag">GENERAL IT</span>
+                        <div class="card-icon" aria-hidden="true">&#128039;</div>
+                        <h3>Linux Journey</h3>
+                        <p>Explore Linux fundamentals and learn how to use the Linux operating system through beginner-friendly lessons.</p>
+                        <ul>
+                            <li>Linux commands</li>
+                            <li>File permissions</li>
+                            <li>Operating system fundamentals</li>
+                        </ul>
+                        <a href="https://linuxjourney.com/" class="card-link" target="_blank" rel="noopener">Visit Linux Journey &rarr;</a>
+                    </article>
+                    <article class="card resource-card" data-category="networking">
+                        <span class="security-tag">NETWORKING</span>
+                        <div class="card-icon" aria-hidden="true">&#127760;</div>
+                        <h3>GNS3</h3>
+                        <p>Practice building virtual network environments and develop hands-on networking skills.</p>
+                        <ul>
+                            <li>Virtual network labs</li>
+                            <li>Network topology design</li>
+                            <li>Routing and switching practice</li>
+                        </ul>
+                        <a href="https://www.gns3.com/" class="card-link" target="_blank" rel="noopener">Visit GNS3 &rarr;</a>
+                    </article>
+                    <article class="card resource-card" data-category="networking">
+                        <span class="security-tag">NETWORKING</span>
+                        <div class="card-icon" aria-hidden="true">&#128269;</div>
+                        <h3>Wireshark</h3>
+                        <p>Learn how network traffic works by capturing and analyzing network packets in authorized environments.</p>
+                        <ul>
+                            <li>Packet analysis</li>
+                            <li>Network troubleshooting</li>
+                            <li>Protocol identification</li>
+                        </ul>
+                        <a href="https://www.wireshark.org/" class="card-link" target="_blank" rel="noopener">Visit Wireshark &rarr;</a>
+                    </article>
                 </div>
             </section>
-            <!-- I created a study checklist so visitors can track their progress. -->
+            <!-- I expanded my study checklist to include ten learning goals. -->
             <section class="learning">
                 <p class="eyebrow">03 / TRACK YOUR PROGRESS</p>
                 <h2>IT Beginner Study Checklist</h2>
@@ -149,6 +186,8 @@
                         <label><input type="checkbox" class="study-check" value="certifications"> Explore IT certifications.</label>
                         <label><input type="checkbox" class="study-check" value="careers"> Choose an IT career interest.</label>
                         <label><input type="checkbox" class="study-check" value="training"> Begin an online training course.</label>
+                        <label><input type="checkbox" class="study-check" value="vlan"> Learn VLANs and subnetting.</label>
+                        <label><input type="checkbox" class="study-check" value="linux"> Practice basic Linux commands.</label>
                     </div>
                     <button type="button" id="reset-progress" class="btn-outline">Reset Progress</button>
                     <p id="study-message" aria-live="polite">Your learning journey starts here.</p>
@@ -176,8 +215,8 @@
                             </tr>
                             <tr>
                                 <td>Tuesday</td>
-                                <td>Network Equipment</td>
-                                <td>Practice identifying network devices.</td>
+                                <td>VLANs and Subnetting</td>
+                                <td>Review network segmentation and IP addressing.</td>
                             </tr>
                             <tr>
                                 <td>Wednesday</td>
@@ -187,17 +226,22 @@
                             <tr>
                                 <td>Thursday</td>
                                 <td>Hands-on Practice</td>
-                                <td>Complete a virtual lab.</td>
+                                <td>Complete a virtual networking lab.</td>
                             </tr>
                             <tr>
                                 <td>Friday</td>
                                 <td>Certifications</td>
-                                <td>Review study materials.</td>
+                                <td>Review certification study materials.</td>
                             </tr>
                             <tr>
-                                <td>Weekend</td>
+                                <td>Saturday</td>
+                                <td>Linux</td>
+                                <td>Practice basic Linux commands.</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
                                 <td>Review</td>
-                                <td>Practice and review challenging topics.</td>
+                                <td>Review challenging topics.</td>
                             </tr>
                         </tbody>
                     </table>
